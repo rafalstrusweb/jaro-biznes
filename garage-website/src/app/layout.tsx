@@ -6,7 +6,6 @@ const BUSINESS_DESC =
   "Profesjonalny warsztat samochodowy w sercu miasta. Naprawy silnika, klimatyzacja, geometria, wymiana opon i pełen serwis. Szybko, rzetelnie, w dobrej cenie.";
 const BUSINESS_URL = "https://warsztat-jaroslaw.pl";
 const BUSINESS_PHONE = "+48 123 456 789";
-const BUSINESS_ADDRESS = "ul. Przykładowa 1, 00-000 Miasto";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS_URL),

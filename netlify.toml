@@ -1,0 +1,5 @@
+[build]
+  base = "garage-website"
+  command = "npm run build"
+  publish = ".next"
+
